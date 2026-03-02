@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="DashboardController">
+    <top>
+        <ToolBar>
+            <Label text="GlobalFin Dashboard" />
+            <Pane fx:id="spacer" HBox.hgrow="ALWAYS" />
+            <TextField promptText="Buscar..." />
+            <Button text="?" />
+        </ToolBar>
+    </top>
+    <left>
+        <VBox spacing="10" prefWidth="200" style="-fx-background-color:#f7f9fc;">
+            <Button text="Clientes"/>
+            <Button text="Reportes"/>
+            <Button text="Operaciones"/>
+            <Button text="Configuración"/>
+        </VBox>
+    </left>
+    <center>
+        <VBox spacing="15" padding="10">
+            <Label text="Tabla de transacciones" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <TableView fx:id="transactionTable">
+                <!-- columnas definidas en código -->
+            </TableView>
+            <Label text="Gráfico de volumen" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <Pane fx:id="chartPane" prefHeight="200" style="-fx-background-color:#fff; -fx-border-color:#ccc;"/>
+        </VBox>
+    </center>
+    <right>
+        <VBox spacing="10" padding="10">
+            <Label text="Alertas" style="-fx-font-size:16px; -fx-font-weight:bold;"/>
+            <Label text="- Fraude"/>
+            <Label text="- Rendimiento"/>
+        </VBox>
+    </right>
+</BorderPane>
